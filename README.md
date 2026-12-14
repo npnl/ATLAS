@@ -1,6 +1,6 @@
 # ATLAS
 ## Anatomical Tracings of Lesions After Stroke - Release 3.0 
-* ATLAS v3.0 manuscript (in preparation)
+* ATLAS v3.0 preprint: https://www.medrxiv.org/content/10.64898/2026.11.25.26369004v1 
 * ATLAS v3.0 is comprised of a training dataset (n=1453), and a generalizability dataset with completely hidden test data (n=362).
 * The training dataset (n=1453) has been released publicly.
 * Both the minimally preprocessed data in native space (containing brain extracted images only) and preprocessed dataset (in MNI space) are archived in INDI (https://fcon_1000.projects.nitrc.org/indi/retro/atlas_download.html).
